@@ -1,0 +1,66 @@
+Endpoints:
+https://mysystem-c6ecfc1b7c0f.herokuapp.com
+
+REGISTER:
+/api/Auth/register
+
+Campos:
+{
+  "name": "string",
+  "lastName": "string",
+  "email": "string",
+  "password": "string"
+}
+
+
+LOGIN:
+/api/Auth/login
+
+Campos:
+{
+  "email": "string",
+  "password": "string"
+}
+
+
+
+REFRESH:
+/api/Auth/refresh       = refresh
+
+
+
+REVOKE:
+/api/Auth/revoke        = revoke
+
+
+
+
+User:
+GET ALL:
+api/User/getAll         = get all users
+
+retorna
+[
+  {
+    "id": 0,
+    "userId": 0,
+    "urlImage": "string",
+    "active": true,
+    "createdAt": "2026-01-19T12:56:32.091Z",
+    "updatedAt": "2026-01-19T12:56:32.091Z"
+  }
+]
+
+
+
+
+
+api/User/getById/{id}   = get by id
+api/User/update/{id}    = update an user
+api/User/delete/{id}    = delete an user
+
+Photos:
+api/photos/getAll       = get all photos
+api/photos/create       = upload new photo
+api/photos/status/{id}  = change photos status 
+api/photos/delete/{id}  = delete a photo
